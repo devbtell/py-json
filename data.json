@@ -1,0 +1,27 @@
+{
+    "P001": {
+        "nombre": "MacBook Neo",
+        "precio": 699.9,
+        "stock": 24
+    },
+    "P002": {
+        "nombre": "Nintendo Switch",
+        "precio": 300.0,
+        "stock": 47
+    },
+    "P003": {
+        "nombre": "PlayStation 4",
+        "precio": 290.5,
+        "stock": 12
+    },
+    "P004": {
+        "nombre": "Galaxy S25",
+        "precio": 479.9,
+        "stock": 48
+    },
+    "P005": {
+        "nombre": "iPhone Air",
+        "precio": 890.7,
+        "stock": 55
+    }
+}
